@@ -1,0 +1,9 @@
+{
+  "produits": [
+    {"nom":"Smartphone Pro X","image":"telephone","prix":699.99,"categorie":"Smartphones","stockFaible":false},
+    {"nom":"Ordinateur Nova 14","image":"ordinateur","prix":899.99,"categorie":"Ordinateurs","stockFaible":false},
+    {"nom":"Écouteurs AirSound","image":"casque","prix":199.99,"categorie":"Accessoires","stockFaible":true},
+    {"nom":"Chargeur USB-C","image":"chargeur","prix":29.99,"categorie":"Accessoires","stockFaible":false},
+    {"nom":"Montre connectée","image":"montre","prix":229.00,"categorie":"Accessoires","stockFaible":false}
+  ]
+}
